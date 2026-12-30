@@ -1,0 +1,33 @@
+name: 问题反馈
+description: 行为异常、报错或与预期不符
+labels: [bug]
+body:
+  - type: input
+    id: env-version
+    attributes:
+      label: 环境与版本
+      description: 例如 Minecraft / MCDR / Fabric / 插件或数据包版本号
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 期望的行为与实际的行为
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 尽量写清触发条件与操作顺序
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图
+      description: 相关控制台输出、报错 traceback（注意脱敏 Token 等敏感信息）
+      render: text
+    validations:
+      required: false
