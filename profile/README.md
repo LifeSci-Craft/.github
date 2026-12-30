@@ -18,7 +18,7 @@ LifeSci-Craft 服务器用得到的 MCDReforged 插件、模组、数据包与�
 
 | 仓库 | 说明 |
 | --- | --- |
-| [Carpet-LSC-Addition](https://github.com/LifeSci-Craft/Carpet-LSC-Addition) | Fabric Carpet 拓展。不死图腾扳手（主手转动方块、副手反转放置朝向）、背包图腾保命、Carpet Extra 的精准放置协议移植、树叶快速腐烂、村民被绿宝石吸引、白天睡觉、`/ping` 查看延迟；7 条规则默认全关。服务端模组，玩家无需安装，支持 Minecraft 26.1 – 26.3。 |
+| [Carpet-LSC-Addition](https://github.com/LifeSci-Craft/Carpet-LSC-Addition) | Fabric Carpet 拓展。包含不死图腾扳手、背包图腾保命、精准放置协议、树叶快速腐烂、村民背包、制箭台活化、绿宝石吸引村民、白天睡觉等 27 条规则（默认全关）。服务端模组（客户端可选），支持 Minecraft 26.1 – 26.4.1（`main` 为 26.4+，`mc/26.1-26.3` 为 26.1 – 26.3）。 |
 
 ## 数据包
 
@@ -60,7 +60,7 @@ MCDReforged plugins, mods, datapacks and web pages built for the **LifeSci-Craft
 
 | Repository | Description |
 | --- | --- |
-| [Carpet-LSC-Addition](https://github.com/LifeSci-Craft/Carpet-LSC-Addition) | A Fabric Carpet extension. Totem wrench (rotate the aimed block in the main hand, invert placement facing in the off hand), inventory totem, the Carpet Extra accurate block placement protocol, fast leaf decay, emerald-villager temptation, daytime sleeping and `/ping`; all 7 rules default to off. Server-side only, no client install needed, Minecraft 26.1 – 26.3. |
+| [Carpet-LSC-Addition](https://github.com/LifeSci-Craft/Carpet-LSC-Addition) | A Fabric Carpet extension with 27 rules (default off), including totem wrench, inventory totem, accurate block placement, fast leaf decay, villager backpack, fletching table, emerald-villager temptation, and daytime sleeping. Server-side (client optional), Minecraft 26.1 – 26.4.1 (`main` for 26.4+, `mc/26.1-26.3` for 26.1 – 26.3). |
 
 ### Datapacks
 
