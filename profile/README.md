@@ -24,8 +24,8 @@ LifeSci-Craft 服务器用得到的 MCDReforged 插件、模组、数据包与�
 
 | 仓库 | 说明 |
 | --- | --- |
-| [CraftHead-26.3](https://github.com/LifeSci-Craft/CraftHead-26.3) | 合成头颅 —— Minecraft Java 26.3 可用版。非官方。 |
-| [EndermanFix-26.3](https://github.com/LifeSci-Craft/EndermanFix-26.3) | 末影人修复 —— 原数据包移植到 26.3 的版本。非官方，与原作者无隶属关系。 |
+| [CraftHead-26.3](https://github.com/LifeSci-Craft/CraftHead-26.3) | 合成头颅 —— Minecraft Java 26.3 – 26.4.1 可用版。非官方。 |
+| [EndermanFix-26.3](https://github.com/LifeSci-Craft/EndermanFix-26.3) | 末影人修复 —— 原数据包移植到 26.3 – 26.4.1 的版本。非官方，与原作者无隶属关系。 |
 
 ## 网页
 
@@ -66,8 +66,8 @@ MCDReforged plugins, mods, datapacks and web pages built for the **LifeSci-Craft
 
 | Repository | Description |
 | --- | --- |
-| [CraftHead-26.3](https://github.com/LifeSci-Craft/CraftHead-26.3) | Craft player heads — Minecraft Java 26.3 build. Unofficial. |
-| [EndermanFix-26.3](https://github.com/LifeSci-Craft/EndermanFix-26.3) | Enderman fix — the original datapack ported to 26.3. Unofficial, not affiliated with the original author. |
+| [CraftHead-26.3](https://github.com/LifeSci-Craft/CraftHead-26.3) | Craft player heads — Minecraft Java 26.3 – 26.4.1 build. Unofficial. |
+| [EndermanFix-26.3](https://github.com/LifeSci-Craft/EndermanFix-26.3) | Enderman fix — the original datapack ported to 26.3 – 26.4.1. Unofficial, not affiliated with the original author. |
 
 ### Web
 
