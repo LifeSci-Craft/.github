@@ -14,6 +14,12 @@ LifeSci-Craft 服务器用得到的 MCDReforged 插件、模组、数据包与�
 | [MCDR-ModUpdateChecker](https://github.com/LifeSci-Craft/MCDR-ModUpdateChecker) | 把服务端 `mods` 目录里的每个 jar 与 Modrinth 上已发布的版本逐一比对，告诉管理员哪些 Mod 有新版本。 |
 | [MCDR-IdleGuard](https://github.com/LifeSci-Craft/MCDR-IdleGuard) | 群组服的子服没人玩了就自动休眠、玩家连接时自动唤醒；休眠期间由假服务端顶替端口，服务器列表与玩家连接都能得到回应。 |
 
+## Velocity 插件
+
+| 仓库 | 说明 |
+| --- | --- |
+| [LSC-whitelist](https://github.com/LifeSci-Craft/LSC-whitelist) | 面向 Velocity 代理端的轻量级单插件群组白名单。内置管理员名单，无需 LuckPerms 即可在游戏内管理全服白名单，兼容原版 whitelist.json。 |
+
 ## 模组
 
 | 仓库 | 说明 |
@@ -35,7 +41,7 @@ LifeSci-Craft 服务器用得到的 MCDReforged 插件、模组、数据包与�
 
 ---
 
-按主题筛选：[MCDR 插件](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Amcdr-plugin) · [模组](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-mod) · [数据包](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-datapack) · [网页](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Agithub-pages)
+按主题筛选：[MCDR 插件](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Amcdr-plugin) · [Velocity 插件](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Avelocity-plugin) · [模组](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-mod) · [数据包](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-datapack) · [网页](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Agithub-pages)
 
 ---
 
@@ -55,6 +61,12 @@ MCDReforged plugins, mods, datapacks and web pages built for the **LifeSci-Craft
 | [MCDR-ServerLogFilter](https://github.com/LifeSci-Craft/MCDR-ServerLogFilter) | Hides noisy server-console lines from the MCDR console using configurable regex rules. The server's own log file is left untouched. |
 | [MCDR-ModUpdateChecker](https://github.com/LifeSci-Craft/MCDR-ModUpdateChecker) | Compares every jar in the server's `mods` folder against Modrinth and reports which mods have a newer build. |
 | [MCDR-IdleGuard](https://github.com/LifeSci-Craft/MCDR-IdleGuard) | Sleeps the backend servers of a proxy network when nobody is playing and wakes them when a player connects; a fake server holds the port while they are asleep. |
+
+### Velocity plugins
+
+| Repository | Description |
+| --- | --- |
+| [LSC-whitelist](https://github.com/LifeSci-Craft/LSC-whitelist) | A lightweight standalone whitelist plugin for Velocity proxies with a built-in admin list (no LuckPerms required) and vanilla whitelist.json compatibility. |
 
 ### Mods
 
@@ -77,6 +89,6 @@ MCDReforged plugins, mods, datapacks and web pages built for the **LifeSci-Craft
 
 ---
 
-Browse by topic: [MCDReforged plugins](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Amcdr-plugin) · [Mods](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-mod) · [Datapacks](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-datapack) · [Web](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Agithub-pages)
+Browse by topic: [MCDReforged plugins](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Amcdr-plugin) · [Velocity plugins](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Avelocity-plugin) · [Mods](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-mod) · [Datapacks](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Aminecraft-datapack) · [Web](https://github.com/orgs/LifeSci-Craft/repositories?q=topic%3Agithub-pages)
 
 </details>
